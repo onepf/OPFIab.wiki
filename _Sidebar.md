@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Library Architecture]]
 * Usage
-  * Initializing
+  * Configuration
   * Picking Provider
   * IabHelper
 * Billing Providers
