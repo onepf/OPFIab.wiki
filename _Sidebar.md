@@ -5,7 +5,7 @@
   * [[Google]]
 * Usage
   * [[Configuration]]
-  * [[Picking Provider]]
+  * [[Pick Provider]]
   * [[In-App Billing Helper]]
 * [[Testing]]
 * [[Implementing Billing Provider]]
