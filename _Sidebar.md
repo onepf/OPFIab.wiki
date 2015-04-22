@@ -1,8 +1,8 @@
 * [[Home]]
 * [[Library Architecture]]
 * Usage
-  * Configuration
-  * Picking Provider
+  * [[Configuration]]
+  * [[Picking Provider]]
   * IabHelper
 * Billing Providers
   * [[Amazon]]
