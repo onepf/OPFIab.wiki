@@ -24,6 +24,25 @@ dependencies {
     compile 'com.amazon:in-app-purchasing:2.0.61'
 }
 ```
+
+### Adding as `jar`
+Add following entries to your `AndroidManifest.xml`
+```xml
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+  <application>
+      <receiver
+          android:name="com.amazon.device.iap.ResponseReceiver"
+          android:exported="true">
+          <intent-filter>
+            <action
+              android:name="com.amazon.inapp.purchasing.NOTIFY"
+              android:permission="com.amazon.inapp.purchasing.Permission.NOTIFY"/>
+          </intent-filter>
+      </receiver>
+  </application>
+```
+
 ### Usage
 ```java
 final AmazonBillingProvider amazon = new AmazonBillingProvider.Builder(context)
@@ -37,6 +56,9 @@ According to [official documentation](https://developer.amazon.com/public/apis/e
 Unfortunately that means you'll have to make your own implementation of `PurchaseVerifier` interface. Check out [[Implementing Billing Provider]] for more details.
 
 ### Testing
+todo
+
+### Proguard
 todo
 
 ### Known Issues
