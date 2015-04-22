@@ -3,7 +3,7 @@
 * Usage
   * [[Configuration]]
   * [[Picking Provider]]
-  * IabHelper
+  * [[In-App Billing Helper]]
 * Billing Providers
   * [[Amazon]]
   * [[Google]]
