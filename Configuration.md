@@ -16,7 +16,6 @@ final BillingListener myListener = new SimpleBillingListener() {
     @Override
     public void onConsume(@NonNull final ConsumeResponse consumeResponse) {
         super.onConsume(consumeResponse);
-        // Available gas should be persistent regardless of current billing state
         if (consumeResponse.isSuccessful()) {
             MyPresistentStorage.awardCoins();
         }
