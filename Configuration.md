@@ -46,4 +46,4 @@ public class MyApplication extends Application {
 }
 ```
 
-Now library should be properly initialized all that's left is juts [[Pick Provider]].
+Now library should be properly initialized, all that's left is juts [[Pick Provider]].
