@@ -1,11 +1,11 @@
 * [[Home]]
 * [[Library Architecture]]
+* Billing Providers
+  * [[Amazon]]
+  * [[Google]]
 * Usage
   * [[Configuration]]
   * [[Picking Provider]]
   * [[In-App Billing Helper]]
-* Billing Providers
-  * [[Amazon]]
-  * [[Google]]
 * [[Testing]]
 * [[Implementing Billing Provider]]
