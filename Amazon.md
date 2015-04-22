@@ -28,19 +28,19 @@ dependencies {
 ### Adding as `jar`
 Add following entries to your `AndroidManifest.xml`
 ```xml
-  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 
-  <application>
-      <receiver
-          android:name="com.amazon.device.iap.ResponseReceiver"
-          android:exported="true">
-          <intent-filter>
+<application>
+    <receiver
+        android:name="com.amazon.device.iap.ResponseReceiver"
+        android:exported="true">
+        <intent-filter>
             <action
-              android:name="com.amazon.inapp.purchasing.NOTIFY"
-              android:permission="com.amazon.inapp.purchasing.Permission.NOTIFY"/>
-          </intent-filter>
-      </receiver>
-  </application>
+                android:name="com.amazon.inapp.purchasing.NOTIFY"
+                android:permission="com.amazon.inapp.purchasing.Permission.NOTIFY"/>
+        </intent-filter>
+    </receiver>
+</application>
 ```
 
 ### Usage
