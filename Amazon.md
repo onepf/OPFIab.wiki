@@ -45,7 +45,9 @@ Add following entries to your `AndroidManifest.xml`
 ### Usage
 ```java
 final AmazonBillingProvider amazon = new AmazonBillingProvider.Builder(context)
+                // optional
                 .setPurchaseVerifier(new MyAmazonPurchaseVerifier())
+                // optional
                 .setSkuResolver(new MyAmazonSkuResolver())
                 .build();
 ```
