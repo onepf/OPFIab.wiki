@@ -23,7 +23,7 @@ Add following to you `AndroidManifest.xml`
 ```xml
     <application>
         <activity
-            android:name=".android.OPFIabActivity"
+            android:name="org.onepf.opfiab.android.OPFIabActivity"
             android:configChanges="fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
             android:launchMode="singleTask"
             android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
