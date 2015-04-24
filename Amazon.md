@@ -72,8 +72,6 @@ There are two ways to test Amazon in-app billing with you app.
 
 It's recommended to that you try both before releasing your app.
 
-### Known Issues
-
 ### FAQ
  - I'm logged in Amazon but I get `Unauthorized` response code from library.
 
