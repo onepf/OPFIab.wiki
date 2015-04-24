@@ -18,9 +18,7 @@ All IabHelpers support following operations:
 ### Purchasing
 Some billing providers may require `Activity` instance to properly handle purchase request. 
 
-It's possible to purchase SKU without activity, in that case library will launch new invisible activity and use it for purchase.
-
-However it's strongly recommended to supply existing activity, in that case `onActivityResult()` callback **must be delegated to IabHelper instance**.
+It's possible to purchase SKU without activity, in that case library will launch new invisible activity and use it for purchase. However it's strongly recommended to supply existing activity, in that case `onActivityResult()` callback **must be delegated to IabHelper instance**.
 
 ### SimpleIabHelper
 `OPFIab.getSimpleHelper()`
