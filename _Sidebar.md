@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Library Architecture]]
 * Billing Providers
   * [[Amazon]]
   * [[Google]]
