@@ -41,5 +41,10 @@ Be sure to check out our usage guide:
 * [[Pick Provider]]
 * [[In-App Billing Helper]]
 
+Enable logging:
+```java
+OPFLog.setEnabled(BuildConfig.DEBUG, true);
+```
+
 ### ProGuard
 todo
