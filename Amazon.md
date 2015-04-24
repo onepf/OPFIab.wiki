@@ -53,16 +53,26 @@ final AmazonBillingProvider amazon = new AmazonBillingProvider.Builder(context)
 
 ### Purchase Verification
 According to [official documentation](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/verifying-receipts-in-iap-2.0) Amazon recommends using server-side purchase verification.<br>
-Unfortunately that means you'll have to make your own implementation of `PurchaseVerifier` interface. Check out [[Implementing Billing Provider]] for more details.
-
-### Testing
-todo
+Unfortunately that means you'll have to make your own implementation of `PurchaseVerifier` interface.
 
 ### Proguard
 todo
 
-### Known Issues
-todo
+### Testing
+There are two ways to test Amazon in-app billing with you app.
 
+1. Using Amazon App Tester
+  * [App Tester User Guide](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/app-tester-user-guide)
+  * Download and install [Amazon App Tester](http://www.amazon.com/Amazon-App-Tester/dp/B00BN3YZM2)
+  * Add [JSON file](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/installing-and-configuring-app-tester#Obtaining a JSON Data File) to your testing device.
+
+2. Live App Testing
+  * [Getting Started](https://developer.amazon.com/public/resources/development-tools/live-app-testing/docs/getting-started)
+
+It's recommended to that you try both before releasing your app.
+
+### Known Issues
+ - I'm logged in Amazon but I get `Unauthorized` response code from library.
+App can only communicate with Amazon Store if it was downloaded from it. To test your app without uploading it to store you'll need Amazon App Tester. 
 ### FAQ
 todo
