@@ -24,7 +24,7 @@ final BillingListener myListener = new SimpleBillingListener() {
 ```
 
 ### Define `Configuration`
-There are several options available in `Configuration` object, check JavaDoc for more details.
+There are several options available in `Configuration` object, check **JavaDoc** for more details.
 ```java
 final Configuration configuration = new Configuration.Builder()
         // Billing providers will be prioritized in the same order you added them
