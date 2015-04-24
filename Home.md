@@ -13,6 +13,23 @@ Dependencies:
 * [OPFUtils](https://github.com/onepf/OPFUtils)
   - Gradle: `compile 'org.onepf:opfutils:0.1.21'`
   - [Download](https://github.com/greenrobot/EventBus/releases)
+* OPFIab
+  - Gradle: `compile 'org.onepf:opfiab:0.2.0@aar`
+  - [Download](https://github.com/onepf/OPFIab/releases)
+
+If for some reason you don't want to use `AAR` it's possible to hook up `OPFIab` as `jar`.
+
+Add following to you `AndroidManifest.xml`
+```xml
+    <application>
+        <activity
+            android:name=".android.OPFIabActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+            android:launchMode="singleTask"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+    </application>
+```
+
 
 ## Supported Billing Providers
 * [[Amazon]]
