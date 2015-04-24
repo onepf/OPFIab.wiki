@@ -17,3 +17,5 @@ Most suitable will be picked according to following factors:
 * If `skipUnauthorized` option is set, only authorized providers will be considered.
 * If application was previously set up to work with some billing provider, it will be considered first.
 * First available provider will be picked, according to priority the were added.
+
+More details available in **JavaDoc**.
