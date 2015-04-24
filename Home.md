@@ -5,7 +5,7 @@ OPFiab is Android library which provides easy way to integrate in-app billing, d
 * Extensible moduled architecture.
 * Flexible API.
 
-## Setup
+### Setup
 Dependencies:
 * [EventBus](https://github.com/greenrobot/EventBus)
   - Gradle: `compile 'de.greenrobot:eventbus:2.4.0'`
@@ -29,9 +29,17 @@ Add following to you `AndroidManifest.xml`
             android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
     </application>
 ```
-
-
-## Supported Billing Providers
+To add support for specific billing provider check out corresponding wiki page.
+### Supported Billing Providers
 * [[Amazon]]
 * [[Google]]
 * Samsung is on the way
+
+### Usage
+Be sure to check out our usage guide:
+* [[Configuration]]
+* [[Pick Provider]]
+* [[In-App Billing Helper]]
+
+### ProGuard
+todo
