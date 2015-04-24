@@ -7,5 +7,5 @@
   * [[Configuration]]
   * [[Pick Provider]]
   * [[In-App Billing Helper]]
-* [[Testing]]
+* [[Samples]]
 * [[Implementing Billing Provider]]
