@@ -57,12 +57,19 @@ According to [official documentation](https://developer.amazon.com/public/apis/e
 Unfortunately that means you'll have to make your own implementation of `PurchaseVerifier` interface.
 
 ### Proguard
-todo
+```
+-optimizationpasses 1 
+
+-dontwarn com.amazon.**
+-keep class com.amazon.** {*;}
+-keepattributes *Annotation* 
+```
+Check [here](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/obfuscating-the-code) for more details.
 
 ### Testing
 There are two ways to test Amazon in-app billing with you app.
 
-1. Using Amazon App Tester
+1. Using Amazon App Tester-optimizationpasses 1 
   * [App Tester User Guide](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/app-tester-user-guide)
   * Download and install [Amazon App Tester](http://www.amazon.com/Amazon-App-Tester/dp/B00BN3YZM2)
   * Add [JSON file](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/installing-and-configuring-app-tester#Obtaining a JSON Data File) to your testing device.
