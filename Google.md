@@ -44,9 +44,9 @@ It's also strongly recommended to test your app thoroughly using one of the [tes
 
 ### Proguard
 ```
--keep class com.android.vending.billing.**
+-keepattributes InnerClasses
+-keep class com.android.vending.billing.** {*;}
 ```
-
 ### FAQ
  * I canceled my subscription from developer console but I get `ITEM_ALREADY_OWNED` status from library when I try to re-purchase it.
 
