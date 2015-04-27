@@ -12,8 +12,7 @@ dependencies {
 ```
 
 ### Adding as `jar`
-* Add [AIDL file](https://github.com/onepf/OPFIab/blob/master/opfiab-providers/google/src/main/aidl/com/android/vending/billing/IInAppBillingService.aidl) to your project.
-* Add following entries to your `AndroidManifest.xml`
+Add following entries to your `AndroidManifest.xml`
 ```xml
 <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
 <uses-permission android:name="com.android.vending.BILLING"/>
