@@ -12,7 +12,7 @@ Dependencies:
   - [Download](https://github.com/greenrobot/EventBus/releases)
 * [OPFUtils](https://github.com/onepf/OPFUtils)
   - Gradle: `compile 'org.onepf:opfutils:0.1.21'`
-  - [Download](https://github.com/greenrobot/EventBus/releases)
+  - [Download](https://github.com/onepf/OPFUtils/releases)
 * OPFIab
   - Gradle: `compile 'org.onepf:opfiab:0.2.0@aar`
   - [Download](https://github.com/onepf/OPFIab/releases)
