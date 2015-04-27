@@ -47,4 +47,9 @@ OPFLog.setEnabled(BuildConfig.DEBUG, true);
 ```
 
 ### ProGuard
-todo
+```
+-keepclassmembers class ** {
+    public void onEvent*(**);
+}
+-dontwarn edu.umd.cs.findbugs.annotations.*
+```
