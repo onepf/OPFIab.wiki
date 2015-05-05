@@ -69,7 +69,7 @@ Check [here](https://developer.amazon.com/public/apis/earn/in-app-purchasing/doc
 ### Testing
 There are two ways to test Amazon in-app billing with you app.
 
-1. Using Amazon App Tester-optimizationpasses 1 
+1. Using Amazon App Tester
   * [App Tester User Guide](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/app-tester-user-guide)
   * Download and install [Amazon App Tester](http://www.amazon.com/Amazon-App-Tester/dp/B00BN3YZM2)
   * Add [JSON file](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/installing-and-configuring-app-tester#Obtaining a JSON Data File) to your testing device.
