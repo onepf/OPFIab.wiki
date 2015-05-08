@@ -1,7 +1,7 @@
 Before proceeding make sure you understand [[Configuration]].
 
 ### Picking Billing Provider
-Billing provider - in an implementation of `BillingProvider` interface which handles all billing operations specific to some app store or SDK. 
+Billing provider - is an implementation of `BillingProvider` interface which handles all billing operations specific to some app store or SDK. 
 
 In order to handle billing library must first choose the most suitable billing provider. In terms of this library this process is called **setup**.
 
