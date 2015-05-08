@@ -38,7 +38,7 @@ It's [strongly recommended](https://developer.android.com/google/play/billing/bi
 ### Testing
 [Documentation](https://developer.android.com/google/play/billing/billing_testing.html)
 
-Easiest way to test Google Play billing with your app is using [pre-defined SKUs](https://developer.android.com/google/play/billing/billing_testing.html#billing-testing-static).
+Easiest way to test Google Play billing with your app is using [pre-defined SKUs](https://developer.android.com/google/play/billing/billing_testing.html#billing-testing-static). Please note that Google doesn't sign purchases made with this SKUs, so you can't test purchase verification with them.
 
 It's also strongly recommended to test your app thoroughly using one of the [test distribution channels](https://developer.android.com/google/play/billing/billing_testing.html#billing-testing-test). 
 
