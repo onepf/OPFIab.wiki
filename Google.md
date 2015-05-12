@@ -7,7 +7,7 @@ Only API 3 is supported.
 ###Dependency
 ```groovy
 dependencies {
-  compile 'org.onepf:opfiab-google:0.2.0@aar'
+  compile 'org.onepf:opfiab-google:0.2.1@aar'
 }
 ```
 
