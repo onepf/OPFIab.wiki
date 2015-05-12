@@ -19,7 +19,7 @@ allprojects {
 Dependencies:
 ```groovy
 dependencies {
-    compile 'org.onepf:opfiab-amazon:0.2.0@aar'
+    compile 'org.onepf:opfiab-amazon:0.2.1@aar'
     compile 'com.amazon:in-app-purchasing:2.0.61'
 }
 ```
