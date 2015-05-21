@@ -48,7 +48,7 @@ Version of `AdvancedIabHelper` designed to be used from `Activity`.
 `OPFIab.getFragmentHelper(Fragment)`
 Version of `AdvancedIabHelper` designed to be used from `Fragment`.
 
-Supplied `Fragment` instance must support nested fragments.
+Supplied `Fragment` instance must support nested fragments (Android API 17+).
 * Automatically manage register/unregister for corresponding listeners.
 
 Make sure to check **JavaDoc** for more details.
