@@ -11,10 +11,10 @@ Dependencies:
   - Gradle: `compile 'de.greenrobot:eventbus:2.4.0'`
   - [Download](https://github.com/greenrobot/EventBus/releases)
 * [OPFUtils](https://github.com/onepf/OPFUtils)
-  - Gradle: `compile 'org.onepf:opfutils:0.1.22'`
+  - Gradle: `compile 'org.onepf:opfutils:x.x.x'`
   - [Download](https://github.com/onepf/OPFUtils/releases)
 * OPFIab
-  - Gradle: `compile 'org.onepf:opfiab:0.2.1@aar`
+  - Gradle: `compile 'org.onepf:opfiab:x.x.x@aar`
   - [Download](https://github.com/onepf/OPFIab/releases)
 
 If for some reason you don't want to use `AAR` it's possible to hook up `OPFIab` as `jar`.
