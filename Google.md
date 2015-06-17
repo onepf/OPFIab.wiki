@@ -31,7 +31,7 @@ final GoogleBillingProvider google = new GoogleBillingProvider.Builder(context)
 ### Purchase Verification
 According to [Security and Design](https://developer.android.com/google/play/billing/billing_best_practices.html) you should perform signature verification on all purchased items. 
 
-Easiest way to do it is extending `GooglePurchaseVerifier` class.
+Easiest way to do it is extending `PublicKeyPurchaseVerifier` class.
 
 It's [strongly recommended](https://developer.android.com/google/play/billing/billing_best_practices.html#key) to encrypt you public key in some way.
 
@@ -51,4 +51,3 @@ It's also strongly recommended to test your app thoroughly using one of the [tes
  * I canceled my subscription from developer console but I get `ITEM_ALREADY_OWNED` status from library when I try to re-purchase it.
 
 Unfortunately there's nothing to be done. Once subscription is canceled it's no longer returned in users inventory but purchasing it again remains unavailable.
-
