@@ -48,6 +48,6 @@ It's also strongly recommended to test your app thoroughly using one of the [tes
 -keep class com.android.vending.billing.** {*;}
 ```
 ### FAQ
- * I canceled my subscription from developer console but I get `ITEM_ALREADY_OWNED` status from library when I try to re-purchase it.
+>I canceled my subscription from developer console but I get `ITEM_ALREADY_OWNED` status from library when I try to re-purchase it.
 
 Unfortunately there's nothing to be done. Once subscription is canceled it's no longer returned in users inventory but purchasing it again remains unavailable.
