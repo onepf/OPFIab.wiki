@@ -2,6 +2,7 @@
 * Billing Providers
   * [[Amazon]]
   * [[Google]]
+  * [[Samsung]]
 * Usage
   * [[Configuration]]
   * [[Pick Provider]]
