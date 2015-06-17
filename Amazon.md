@@ -83,3 +83,6 @@ It's recommended to that you try both before releasing your app.
  - I'm logged in Amazon but I get `Unauthorized` response code from library.
 
 App can only communicate with Amazon Store if it was downloaded from it. To test your app without uploading it to store you'll need Amazon App Tester. 
+ - I've just purchased something, but it's not returned in inventory.
+
+Amazon takes some time (few minutes) to update inventory and add newly purchased items to it. Thus it's best to handle purchase is `onPurchase()` callback.
