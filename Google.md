@@ -7,7 +7,7 @@ Only API 3 is supported.
 ###Dependency
 ```groovy
 dependencies {
-  compile 'org.onepf:opfiab-google:x.xx.xx@aar'
+  compile 'org.onepf:opfiab-google:x.x.x@aar'
 }
 ```
 
@@ -24,7 +24,7 @@ final GoogleBillingProvider google = new GoogleBillingProvider.Builder(context)
                  // optional
                 .setPurchaseVerifier(new SimpleGooglePurchaseVerifier(GOOGLE_PLAY_KEY))
                  // required
-                .setSkuResolver(new MyGoogleMapSkuResolver())
+                .setSkuResolver(new GoogleMapSkuResolver())
                 .build();
 ```
 
