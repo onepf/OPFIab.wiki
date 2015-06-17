@@ -1,18 +1,18 @@
-This `BillingProvider` implementation add support for [Samsung Galaxy Apps](http://www.samsung.com/in/apps/mobile/galaxyapps/).
+This `BillingProvider` implementation adds support for [Samsung Galaxy Apps](http://www.samsung.com/in/apps/mobile/galaxyapps/).
 
 ###Limitations
-Samsung has rather ehm.. *unusual* billing API, thus its BillingProvide has some limitations:
+Samsung has rather ehm.. *unusual* billing API, thus there are some limitations:
 
 1. [There's no `consume` concept](http://developer.samsung.com/forum/thread/a/201/244297) in Samsung billing.
-    * To work around this OPFIab will not return Samsung consumable items in `InventoryResponse`. The only way to handle consumable purchase is via `onPurchase()` callback. This may change in future with `PersistentStorage` concept.
+    * To work around this OPFIab doesn't return Samsung consumable items in `InventoryResponse`. The only way to handle consumable purchase is via `onPurchase()` callback. This may change in future with `PersistentStorage` concept.
+
+1. Samsung may return wrong item type in `SkuDetails`.
+     * According to documentation there are four item type codes: `CONSUMABLE("00"), NON_CONSUMABLE("01"), SUBSCRIPTION("02"), ALL("10")`. However, Samsung may return another item type - "03". OPFIab will ignore such items.
 
 1. Samsung `PurchasedItem` doesn't have item type information.
      * The only way to find it out is to query `SkuDetails` before purchase, which may take considerable time.
 
-2. Samsung may return wrong item type in `SkuDetails`.
-     * According to documentation there are four item type codes: `CONSUMABLE("00"), NON_CONSUMABLE("01"), SUBSCRIPTION("02"), ALL("10")`. However, Samsung may return another item type - "03". OPFIab will ignore such items.
-
-4. Sometimes Samsung `AccountActivity` can finish with error for no apparent reason.
+1. Sometimes Samsung `AccountActivity` can finish with error for no apparent reason.
      * OPFIab will return `UNAUTHORISED` response code in this case.
 
 ###Links
