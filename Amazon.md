@@ -6,7 +6,7 @@ This `BillingProvider` implementation adds support for [Amazon Appstore](http://
 ###Dependency
 Amazon billing provider depends on proprietary ```in-app-purchasing.jar``` which can be found within Amazon Mobile App SDK.
 
-You can download it yourself and manually add it to your project, or user [our GitHub hosted repo](https://github.com/onepf/OPF-mvn-repo) instead:
+You can download it yourself and manually add it to your project, or use [our GitHub hosted repo](https://github.com/onepf/OPF-mvn-repo) instead:
 ```groovy
 allprojects {
   repositories {
