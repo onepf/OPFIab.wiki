@@ -1,8 +1,8 @@
 #Introduction to OPFIab
-OPFiab is Android library which provides easy way to integrate in-app billing, developed with following goals in mind:
+OPFIab is Android library which provides easy way to integrate in-app billing, developed with following goals in mind:
 
 * Multiple billing providers (Appstores) support.
-* Extensible moduled architecture.
+* Extensible modular architecture.
 * Flexible API.
 
 ### Setup
@@ -51,5 +51,4 @@ OPFLog.setEnabled(BuildConfig.DEBUG, true);
 -keepclassmembers class ** {
     public void onEvent*(**);
 }
--dontwarn edu.umd.cs.findbugs.annotations.*
 ```
