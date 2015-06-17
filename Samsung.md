@@ -1,7 +1,7 @@
 This `BillingProvider` implementation add support for [Samsung Galaxy Apps](http://www.samsung.com/in/apps/mobile/galaxyapps/).
 
 ###Limitations
-Samsung has rather ehm.. *unusual* billing API, thus this implementations has some limitations.
+Samsung has rather ehm.. *unusual* billing API, thus its BillingProvide has some limitations:
 
 1. [There's no `consume` concept](http://developer.samsung.com/forum/thread/a/201/244297) in Samsung billing.
     * To work around this OPFIab will not return Samsung consumable items in `InventoryResponse`. The only way to handle consumable purchase is via `onPurchase()` callback. This may change in future with `PersistentStorage` concept.
