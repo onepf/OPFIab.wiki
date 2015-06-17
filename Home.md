@@ -33,7 +33,7 @@ To add support for specific billing provider check out corresponding wiki page.
 ### Supported Billing Providers
 * [[Amazon]]
 * [[Google]]
-* Samsung is on the way
+* [[Samsung]]
 
 ### Usage
 Be sure to check out our usage guide:
