@@ -1,4 +1,6 @@
 This `BillingProvider` implementation adds support for [Amazon Appstore](http://www.amazon.com/mobile-apps/b?node=2350149011).
+
+###Links
 * [Download SDK](https://developer.amazon.com/public/resources/development-tools/sdk)
 * [Documentation](https://developer.amazon.com/public/apis/earn/in-app-purchasing)
 * [Sources](https://github.com/onepf/OPFIab/tree/master/opfiab-providers/amazon)
