@@ -13,9 +13,10 @@ There are two main ways to initialize setup:
 **Setup algorithm is not final and most likely will change in future library versions.**
 
 Most suitable billing provider will be picked according to following factors:
-* Only `available` providers will be considered.
-* If `skipUnauthorized` option is set, only authorized providers will be considered.
-* If application was previously set up to work with some billing provider, it will be considered first.
-* First available provider will be picked, according to priority they were added.
+* Only compatible providers will be considered.
+* If application has already worked with some billing provider, this provider will be considered first.
+* First provider to return `Compatibility.PREFERRED` from `checkCompatibility()` call will be picked.
+* If theres no preferred providers, first compatible one will be picked.
+* If no suitable provider was found, setup will fail with `Status.FAILED`.
 
 More details available in **JavaDoc**.
