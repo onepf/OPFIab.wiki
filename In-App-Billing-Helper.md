@@ -16,9 +16,9 @@ All IabHelpers support following operations:
 * skuDetails - try to load details information about supplied SKUs.
 
 ### Purchasing
-Some billing providers may require `Activity` instance to properly handle purchase request. 
+Some billing providers may require `Activity` instance to properly handle billing request. 
 
-It's possible to purchase SKU without activity, in that case library will launch new invisible activity and use it for purchase. However it's strongly recommended to supply existing activity, in that case `onActivityResult()` callback **must be delegated to IabHelper instance**.
+It's possible to perform billing operation without activity, in that case library will launch new invisible activity and use it for purchase. However it's strongly recommended to supply existing activity, in that case `onActivityResult()` callback **must be delegated to IabHelper instance**.
 
 ### SimpleIabHelper
 `OPFIab.getSimpleHelper()`
@@ -33,7 +33,7 @@ Most straight forward of `IabHelper`s.
 More complex `IabHelper` version. Provides support for:
 * Lazy setup - automatically call `OPFIab.setup()` before executing any billing operation.
 * Billing request queue - automatically add request to queue if library is busy.
-* Listeners API - allows adding listeners for any billing events. Might be very handy to update UI. Before receiving any callbacks `register()` must be called. Similarly `unregister()` **must** be called when callbacks are no longer required.
+* Listeners API - allows adding listeners for any billing events. Might be very handy to update UI. Before receiving any callbacks `register()` must be called. Similarly `unregister()` **must** be called when callbacks are no longer required, otherwise helper object will leak and may cause memory problems to your app.
   
 ### ActivityIabHelper
 `OPFIab.getActivityHelper(Activity)`
