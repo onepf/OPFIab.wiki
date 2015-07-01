@@ -51,4 +51,20 @@ Version of `AdvancedIabHelper` designed to be used from `Fragment`.
 Supplied `Fragment` instance must support nested fragments (Android API 17+).
 * Automatically manage register/unregister for corresponding listeners.
 
+## Handling BillingResponse
+OPFIab tries to unify data return by all billing providers to internal format that contains all essential information required to properly handle billing operation result. However sometimes you might need some additional data returned by specific billing provider. 
+
+In this case it might be useful to check which billing provider is responsible for this request: `BillingResponse.getProviderName()`. Moreover, each successful billing response should contain `originalJson` - JSON representation of raw data initially returned by billing provider. Usually you should be able to easily convert it to specific data type, for example:
+```java
+if (purchaseResponse.isSuccessful()) {
+            final Purchase purchase = purchaseResponse.getPurchase();
+            if (GoogleBillingProvider.NAME.equals(purchaseResponse.getProviderName())) {
+                final GooglePurchase googlePurchase = JsonModel.fromOriginalJson(GooglePurchase.class, purchase);
+                ...
+            }
+            ...
+        }
+```
+
+ 
 Make sure to check **JavaDoc** for more details.
