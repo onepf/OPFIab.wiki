@@ -56,7 +56,7 @@ OPFIab tries to unify data return by all billing providers to internal format th
 
 In this case it might be useful to check which billing provider is responsible for this request: `BillingResponse.getProviderName()`.
 
-Moreover, each successful billing model should contain `originalJson` - JSON representation of raw data initially returned by billing provider. Usually you should be able to easily convert it to specific data type, for example:
+Moreover, each billing model should contain `originalJson` - JSON representation of raw data initially returned by billing provider. Usually you should be able to easily convert it to specific data type, for example:
 ```java
 if (purchaseResponse.isSuccessful()) {
     final Purchase purchase = purchaseResponse.getPurchase();
