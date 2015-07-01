@@ -54,7 +54,9 @@ Supplied `Fragment` instance must support nested fragments (Android API 17+).
 ## Handling BillingResponse
 OPFIab tries to unify data return by all billing providers to internal format that contains all essential information required to properly handle billing operation result. However sometimes you might need some additional data returned by specific billing provider. 
 
-In this case it might be useful to check which billing provider is responsible for this request: `BillingResponse.getProviderName()`. Moreover, each successful billing response should contain `originalJson` - JSON representation of raw data initially returned by billing provider. Usually you should be able to easily convert it to specific data type, for example:
+In this case it might be useful to check which billing provider is responsible for this request: `BillingResponse.getProviderName()`.
+
+Moreover, each successful billing model should contain `originalJson` - JSON representation of raw data initially returned by billing provider. Usually you should be able to easily convert it to specific data type, for example:
 ```java
 if (purchaseResponse.isSuccessful()) {
     final Purchase purchase = purchaseResponse.getPurchase();
