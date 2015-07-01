@@ -35,8 +35,10 @@ Add following entries to your `AndroidManifest.xml`
 ### Usage
 ```java
 final SamsungBillingProvider samsung = new SamsungBillingProvider.Builder(context)
+                // optional, production mode is used by default
+                .setBillingMode(BillingMode.PRODUCTION)
                 // optional
-                .setPurchaseVerifier(new SamsungPurchaseVerifier(context))
+                .setPurchaseVerifier(new SamsungPurchaseVerifier(context, BillingMode.PRODUCTION))
                 // required
                 .setSkuResolver(new SamsungMapSkuResolver(GROUP_ID))
                 .build();
