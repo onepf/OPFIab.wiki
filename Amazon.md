@@ -82,6 +82,9 @@ There are two ways to test Amazon in-app billing with you app.
 It's recommended to that you try both before releasing your app.
 
 ### FAQ
+>When something goes wrong I almost always get 'UNKNOWN_ERROR' response instead of more specific one.
+
+Unfortunately Amazon just doesn't report reason for error. Right now there's nothing we can do about it.
 >I'm logged in Amazon but I get `Unauthorized` response code from library.
 
 App can only communicate with Amazon Store if it was downloaded from it. To test your app without uploading it to store you'll need Amazon App Tester. 
