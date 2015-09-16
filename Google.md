@@ -14,9 +14,8 @@ dependencies {
 ```
 
 ### Adding as `jar`
-Add following entries to your `AndroidManifest.xml`
+Add following entry to your `AndroidManifest.xml`:
 ```xml
-<uses-permission android:name="android.permission.GET_ACCOUNTS"/>
 <uses-permission android:name="com.android.vending.BILLING"/>
 ```
 
